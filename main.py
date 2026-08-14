@@ -657,7 +657,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 class AdvancedWebScraper:
     def __init__(self):
-        self.BOT_TOKEN = "8454384380:AAH1XIgIJ4qnzvJasPCNgpU7rSlPbiflbRY"
+        self.BOT_TOKEN = "8467807885:AAHKTEh1qllCJ6ZMo6zIcuw2gb1OqW7JNMo"
         self.OWNER_ID = 6593129349
         self.OWNER_USERNAME = "@Lucifer"
         self.CHANNEL1_LINK = ""
